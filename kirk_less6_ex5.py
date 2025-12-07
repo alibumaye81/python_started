@@ -37,3 +37,5 @@ if __name__ == '__main__':
     password = getpass('Enter password: ')
     tn = Telnet(ip_addr)
     new_show = show_cmd(tn)
+
+    

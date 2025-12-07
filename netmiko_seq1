@@ -1,0 +1,4 @@
+devices = read_devices("device-file")
+creds = read_device_creds("encrypted-device-creds", "cisco")
+starting_time =  time()
+
